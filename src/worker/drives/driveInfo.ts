@@ -1,4 +1,6 @@
-import si from 'systeminformation'
+import type si from 'systeminformation'
+
+type FsSizeData = Awaited<ReturnType<typeof si.fsSize>>[number]
 
 const fileName = 'driveInfo.ts'
 const area = 'drive-info'
@@ -17,7 +19,7 @@ export class DriveInfo {
   used: number
   available: number
 
-  public constructor(volumeName: string, siDriveInfo: si.Systeminformation.FsSizeData) {
+  public constructor(volumeName: string, siDriveInfo: FsSizeData) {
     const funcName = 'DriveInfo Constructor'
     entryLog(funcName, fileName, area)
 

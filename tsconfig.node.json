@@ -15,13 +15,12 @@
     "composite": true,
     "moduleResolution": "bundler",
     "types": ["electron-vite/node"],
-    "baseUrl": ".",
     "paths": {
-      "@shared-all/*": ["src/shared-all/*"],
-      "@shared-node/*": ["src/shared-node/*"],
-      "@worker/*": ["src/worker/*"],
-      "@main/*": ["src/main/*"],
-      "@resources/*": ["resources/*"]
+      "@shared-all/*": ["./src/shared-all/*"],
+      "@shared-node/*": ["./src/shared-node/*"],
+      "@worker/*": ["./src/worker/*"],
+      "@main/*": ["./src/main/*"],
+      "@resources/*": ["./resources/*"]
     }
   }
 }

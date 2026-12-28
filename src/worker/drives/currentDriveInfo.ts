@@ -30,7 +30,7 @@ export async function updateCurrentDriveInfo(): Promise<boolean> {
   entryLog(funcName, fileName, area)
 
   const newCurrentDriveInfo: DriveInfo[] = []
-  const siDrives: si.Systeminformation.FsSizeData[] = await si.fsSize()
+  const siDrives = await si.fsSize()
   // Attempt to fill in currentDriveInfo
   for (const siDrive of siDrives) {
     condLog(`For drive mounted:'${siDrive.mount}'`, funcName, fileName, area)
